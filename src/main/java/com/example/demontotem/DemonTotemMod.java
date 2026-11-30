@@ -36,8 +36,8 @@ public class DemonTotemMod implements ModInitializer {
     private static final double SPEED_MULT = -0.02;
     /** Вертикальная скорость рывка. ~1.34 даёт примерно 10 блоков высоты. Подкрути при желании. */
     private static final double LEAP_VELOCITY = 1.34;
-    /** Перезарядка рывка в тиках (40 = 2 секунды). */
-    private static final int LEAP_COOLDOWN_TICKS = 40;
+    /** Перезарядка рывка в тиках (240 = 12 секунд). */
+    private static final int LEAP_COOLDOWN_TICKS = 240;
     // =======================
 
     private static final Identifier DAMAGE_ID = Identifier.of(MOD_ID, "totem_damage");
