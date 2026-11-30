@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "demontotem",
+  "version": "1.0.0",
+  "name": "Demon Totem",
+  "description": "Тотем демона: +2 к урону, -15% к прыжку, -2% к скорости, Z — прыжок на 10 блоков.",
+  "authors": ["Author"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.demontotem.DemonTotemMod"],
+    "client": ["com.example.demontotem.DemonTotemClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
