@@ -13,6 +13,7 @@ import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
 import net.minecraft.item.ItemStack;
+import net.minecraft.network.packet.s2c.play.EntityVelocityUpdateS2CPacket;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
@@ -75,7 +76,7 @@ public class DemonTotemMod implements ModInitializer {
 
             Vec3d v = player.getVelocity();
             player.setVelocity(v.x, LEAP_VELOCITY, v.z);
-            player.velocityModified = true;
+                        player.networkHandler.sendPacket(new EntityVelocityUpdateS2CPacket(player));
             player.getItemCooldownManager().set(totem, LEAP_COOLDOWN_TICKS);
         });
     }
